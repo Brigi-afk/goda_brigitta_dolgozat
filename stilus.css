@@ -2,7 +2,7 @@
     box-sizing: border-box;
 }
 body{
-    background-color: rgb(255, 12, 12);
+    background-color: rgba(206, 231, 254);
     width: 80%;
     max-width: 900px;
     margin: auto;
@@ -14,27 +14,35 @@ body{
 }
 
 .fejlec h1{
-    border: 2px solid aquamarine;
+    border: 0px solid;
     text-align: center;
-    padding: 15px;
-    background-color: rgb(30, 109, 119);
-    color: rgb(146, 237, 243);
+    padding: 60px;
+    margin-bottom: 0px;
+    background-color: rgba(48, 62, 78);
+    color: rgba(176, 217, 254);
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 
 .menu ul{
-    background-color: rgb(65, 114, 122);
+    margin-top: 0;
+    padding: 10px;
+    background-color: rgba(67, 79, 93);
     display: grid;
     grid-template-columns: 1fr 1fr;
     padding: 15px;
     text-align: center;
     list-style-type: none;
+    display: grid;
+    grid-template-columns: repeat(2, auto); /* két oszlop a két menüponthoz */
+    justify-content: center; /* a teljes rácsot középre igazítja */
+    list-style: none; /* leveszi a pontokat */
+    gap: 2rem; /* térköz a menüpontok között */
 }
 
 .menu a{
     text-decoration: none;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    color: rgb(83, 172, 224);
+    color: rgba(176, 217, 254);
     font-size: 20px;
     
 }
@@ -54,8 +62,7 @@ img{
 }
 
 .testfelepites{
-    border: 2px solid white;
-    border-color: white;
+    border: 1px solid white;
     padding: 5px;
     margin: 10px;
     background-color: white;
@@ -63,29 +70,29 @@ img{
 }
 
 .testfelepites h2{
-    border: 2px solid rgb(147, 238, 241);
-    border-color: aquamarine;
+    border: 2px solid rgba(231, 243, 255);
+    border-color: white;
     padding: 4px;
     text-align: center;
-    background-color: aquamarine ;
+    background-color: rgba(231, 243, 255);
 }
 
 .eletmod{
-    border: 2px white solid;
+    border: 2px solid white;
     padding: 5px;
     margin: 10px;
     background-color: white;
 }
 
 .eletmod h2{
-    border: 2px solid aquamarine;
-    background-color: aquamarine;
+    border: 2px solid rgba(231, 243, 255);
+    background-color: rgba(231, 243, 255);
     text-align: center;
     padding: 5px;
 }
 
 .populacio{
-    border: 2px white solid;
+    border: 2px solid white;
     padding: 5px;
     margin: 10px;
     background-color: white;
@@ -93,12 +100,12 @@ img{
 
 .populacio h2{
     text-align: center;
-    border: aquamarine;
-    background: aquamarine;
+    border: rgba(231, 243, 255);
+    background: rgba(231, 243, 255);
     padding: 5px;
 }
 
-@media screen and (max-width: 500px) {
+/*  @media screen and (max-width: 500px) {
     .menu ul{
         grid-template-columns: 1fr;
     }
@@ -118,4 +125,4 @@ img{
     }
 
 }
-
+ */
